@@ -1,0 +1,30 @@
+<body>
+<div class="container">
+  <h2>Student Task Manager</h2>
+
+  <!-- LOGIN BOX -->
+  <div id="loginBox">
+    <h3>Login</h3>
+    <input id="email" placeholder="Email"><br>
+    <input id="password" type="password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+  </div>
+
+  <!-- REGISTER BOX -->
+  <div id="registerBox" style="display:none;">
+    <h3>Register New User</h3>
+    <input id="name" placeholder="Name"><br>
+    <input id="regEmail" placeholder="Email"><br>
+    <input id="regPassword" type="password" placeholder="Password"><br>
+    <button onclick="register()">Register</button>
+
+    <p>
+      Already have an account?
+      <a href="#" onclick="showLogin()">Login here</a>
+    </p>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
